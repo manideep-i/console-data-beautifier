@@ -1,0 +1,8 @@
+# Ignore compiled production extension files
+*.vsix
+
+# Ignore internal build build caches and folders
+node_modules/
+dist/
+out/
+.vscode-test/
